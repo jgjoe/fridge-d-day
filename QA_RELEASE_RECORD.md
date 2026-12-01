@@ -5,7 +5,7 @@
 
 ## 최종 상태
 
-**v2.0.0/code5 exact RC / ONEstore v2 검증 통과·배포 완료 / Google Play Alpha 비공개 테스트 출시**
+**v2.0.0/code5 exact RC / ONEstore v2 검증 통과·배포 완료 / Google Play 정식 출시(2026-10-07)**
 
 - v1.0을 원스토어에 출시했다.
 - 출시 후 v1.1 후보에 독립 한국 식품 라벨 55장 QA와 릴리스 게이트를 적용했고, 잔여 오답과 표본 공백을 근거로 **배포를 보류(No-Go)**했다. 이는 프로젝트 전체의 No-Go나 “정확도가 낮아 포기”한 결과가 아니라, 측정과 회귀 기준으로 검증되지 않은 업데이트를 차단한 릴리스 판단이다.
@@ -210,6 +210,6 @@ D-30/D-180 이중 릴리스 회귀:
 - v2.0.0/code5 exact RC는 JVM unit `107/107`, lint `0` errors, Galaxy A32 non-OCR instrumentation `65/65`를 통과했고, `INTERNET` 권한과 비공개 QA/local-agent 엔트리 부재를 다시 확인했다.
 - v2 사용성 검증은 4명·32개 task observation에서 반복 friction을 식별·수정했고, 영향을 받은 2명 대상 4개 repaired flow를 `8/8`로 재검증했다. 소규모 closure evidence로만 사용한다.
 - v2는 light-only(D-028)이며 Settings에 테마 선택기를 노출하지 않는다. Navigation Compose route transition도 D-031에 따라 즉시 전환이다.
-- 배포 상태는 ONEstore v2.0.0/code5 검증 통과·배포 완료(개발자 확인)와 Google Play Alpha `2.0.0/code5` 출시 및 `>=12` opt-in gate 확인까지 진행됐다. 남은 dual-store 완료 gate는 Google Play 14일 요건과 Production 공개다.
+- 배포 상태는 ONEstore v2.0.0/code5 검증 통과·배포 완료(개발자 확인)이고, Google Play는 Alpha `2.0.0/code5` 비공개 테스트와 `>=12` opt-in gate를 거쳐 2026-10-07 정식 출시했다.
 
 자소서 문장, 사용자 규모, 실사용 전체 정확도, 식품 폐기 감소량은 이 문서에서 만들거나 추정하지 않는다.
